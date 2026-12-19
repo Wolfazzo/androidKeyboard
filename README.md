@@ -4,7 +4,7 @@ This project is a fork of Tapless by Azac (https://github.com/azac/tapless.koplu
 
 I have also made some changes to simplify and lighten the plugin. For now, the ability to add swipe dictionaries has been removed, and only English and Italian swipe dictionaries are available.
 
-Long pres on "eng" or "Ita" for choose if you want a line numbers on top on keyboard.
+Long press on "eng" or "Ita" for choose if you want a line numbers on top on keyboard.
 
 Many thanks to Azac for creating Tapless and making this fork possible
 
